@@ -77,12 +77,7 @@
 
 
 
-#做视频skill通用版
 
----
-name: make-video
-description: 用 AI 做横屏知识视频的流程。说「做视频 / 做一期 / 做样片 / 做全片」时使用。
----
 
 # 做视频 Skill（通用版）
 
