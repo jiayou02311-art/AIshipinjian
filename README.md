@@ -8,7 +8,7 @@
 
 ## Skill 内容
 
-入口为 [`SKILL.md`](skills/ai-video-production/SKILL.md)，完整操作说明见 [`AI视频制作.md`](skills/ai-video-production/AI视频制作.md)。八步包括：
+八步包括：
 
 1. ChatCut 与口播剪辑：识别口误、停顿，制作带时间戳字幕和粗剪。
 2. 选择框架：按任务使用 HyperFrames、Remotion 和 FFmpeg。
@@ -23,7 +23,6 @@
 
 ## 《AI做视频｜配套提示词》速查
 
-以下整理自周惊蛰《AI做视频｜配套提示词》。文中的工具组合、节奏数值和提示词是作者演示及经验，按自己的素材、软件版本和成片目标调整；它们不是本仓库已验证的成片结果。
 
 ### 开工准备
 
