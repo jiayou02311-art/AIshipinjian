@@ -4,9 +4,7 @@
 
 ## 安装与使用
 
-1. 将 [`skills/ai-video-production`](skills/ai-video-production/) 整个目录复制到 Codex 用户级技能目录 `~/.codex/skills/ai-video-production/`，保留 `SKILL.md` 和 `AI视频制作.md` 在同一目录。
-2. 在 Codex 中输入 `$ai-video-production`，说明素材路径、目标时长、画幅、风格和交付文件。例如：`$ai-video-production 剪这段口播：D:\素材\口播.mp4，压缩停顿、加同步字幕，导出竖屏视频。`
-3. 先审约 30 秒代表性样片，确认剪口、字幕和音画同步后再导出全片。剪完若要记录可复用经验，说“记下这次剪辑经验”。
+1. 先审约 30 秒代表性样片，确认剪口、字幕和音画同步后再导出全片。剪完若要记录可复用经验，说“记下这次剪辑经验”。
 
 ## Skill 内容
 
