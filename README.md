@@ -394,8 +394,8 @@ Remotion：擅长给口播视频基础上补充图表（示例：“请根据这
 
 
 # 实操经验：
-1.先用codex生成分镜（包括时间、字幕、素材、特效、IP形象动作）（素材需要自己录屏）（生成本人音频：1.用codex 中的dot；2.用codex（要强调“注意整体语速要匀速，断句节奏清楚（在逗号和句号处采用断句）、咬字清晰”）；3.用voicestudio中“本人”音频）；
-2.使用 knowledge-video-motion skill 对上述分镜，每个分镜设计动效提示词；
-2.voicestudio 根据字幕生成克隆音频
-3.将音频给codex生成配音时间轴
-4.根据配音时间轴，分段生成视频（生成特效时，使用 knowledge-video-motion skill根据分镜中特效提示词生成）
+1.先用codex生成分镜（包括时间、字幕、素材、特效、IP形象动作）（素材需要自己录屏）（生成本人音频：1.用codex 中的dot；2.用codex（要强调“注意整体语速要匀速，断句节奏清楚（在逗号和句号处采用断句）、咬字清晰”）；3.用voicestudio中“本人”音频）；  
+2.使用 knowledge-video-motion skill 对上述分镜，每个分镜设计动效提示词；  
+2.voicestudio 根据字幕生成克隆音频  
+3.将音频给codex生成配音时间轴  
+4.根据配音时间轴，分段生成视频（生成特效时，使用 knowledge-video-motion skill根据分镜中特效提示词生成）  
